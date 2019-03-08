@@ -16,7 +16,7 @@ On writing research papers:
 
 ["How to Write an Introduction" by Dr. Om Gnawali](http://www2.cs.uh.edu/~gnawali/courses/cosc6321-s17/hw7.html)
 
-Some of the best examples of technical writing (and these two are co-dependent):
+Some of the best examples of technical writing (papers & blogs go hand in hand!):
 
 [How to trick a neural network into thinking a panda is a vulture](https://codewords.recurse.com/issues/five/why-do-neural-networks-think-a-panda-is-a-vulture)
 
@@ -33,5 +33,5 @@ Some of the best examples of technical writing (and these two are co-dependent):
 [Vitaliy Bushaev](https://towardsdatascience.com/@bushaev)
 [Sylvain Gugger](https://sgugger.github.io/)
 [Sebastian Ruder](http://ruder.io/)
-[Ilya Sutskever](https://blog.openai.com/tag/ilya-sutskever/)
-[Jeremy Howard](https://twitter.com/jeremyphoward)
+[Ilya Sutskever](https://blog.openai.com/tag/ilya-sutskever/) - Sutskever published his Transformer in this blog, not even on arxiv
+[Jeremy Howard](https://twitter.com/jeremyphoward) 
