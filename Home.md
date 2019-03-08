@@ -11,6 +11,7 @@
 Similar tools for PyTorch visualization:
 
 [TensorboardX](https://github.com/lanpa/tensorboardX)
+
 [Visdom](https://github.com/arjunnlp/visdom)
 
 ### Other useful tools
