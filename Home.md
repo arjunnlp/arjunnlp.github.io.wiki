@@ -1,4 +1,4 @@
-# Welcome to the arjunnlp.github.io Wiki. NLP related stuff that can be of use goes here.
+## Welcome to the arjunnlp.github.io Wiki. NLP related stuff that can be of use goes here.
 
 ### Possible research directions, other than what we already do:
 
@@ -7,6 +7,11 @@
 ### SOTA Libraries
 
 ### Visualization Software
+
+Similar tools for PyTorch visualization:
+
+[TensorboardX](https://github.com/lanpa/tensorboardX)
+[Visdom](https://github.com/arjunnlp/visdom)
 
 ### Other useful tools
 
